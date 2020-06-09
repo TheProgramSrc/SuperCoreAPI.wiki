@@ -1,4 +1,4 @@
-## Repository:
+## Repository
 ```xml
 <!-- SuperCoreAPI -->
 <repository>
@@ -7,7 +7,7 @@
 </repository>
 ```
 
-## Dependency:
+## Dependency
 ```xml
 <!-- SuperCoreAPI -->
 <dependency>
@@ -17,8 +17,7 @@
 </dependency>
 ```
 
-![LastVersion](https://img.shields.io/maven-metadata/v?color=%230768b7&label=Last%20Version&metadataUrl=https://repo.codemc.io/repository/maven-public/xyz/theprogramsrc/SuperCoreAPI/maven-metadata.xml)
-
+## Avoiding bugs
 To avoid bugs with other plugins using SuperCoreAPI is recommended to use this maven shade plugin (using relocation settings):
 ```xml
             <plugin>
