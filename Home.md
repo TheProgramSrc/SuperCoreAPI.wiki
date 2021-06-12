@@ -1,21 +1,64 @@
 Welcome to the SuperCoreAPI wiki!
 
+# Installation
 
-# F.A.Q
-#### Is there a maven dependency?<br>
-[Yes! Check this page](https://github.com/TheProgramSrc/SuperCoreAPI/wiki/Getting-Started)
+Repository
+> Feel free to change the comment and the id of the repo.
+```xml
+<!-- TheProgramSrc -->
+<repository>
+    <id>theprogramsrc</id>
+    <url>https://repo.theprogramsrc.xyz/repository/maven-public/</url>
+</repository>
+```
+<br>
 
-#### Can I use the API as local jar?
-Yes, but maybe this will have issues because if there are two plugins using the API and they're not using the same version the user will have a lot of errors.
+![Latest Snapshot](https://img.shields.io/nexus/s/xyz.theprogramsrc/SuperCoreAPI?label=Latest%20SNAPSHOT&server=https%3A%2F%2Frepo.theprogramsrc.xyz)
+![Latest Release](https://img.shields.io/nexus/r/xyz.theprogramsrc/SuperCoreAPI?label=Latest%20RELEASE&nexusVersion=3&server=https%3A%2F%2Frepo.theprogramsrc.xyz)
 
-#### How can I get a checksum for the Dependency Manager?
-[Use this page](https://hash.online-convert.com/sha256-generator), there upload the dependency jar and paste the Base64 checksum
 
-#### What are the differences between Isolated and Reflection Loader Types?
-The Isolated will load the dependency only for your plugin avoiding bugs with other plugins. Reflection loader will load the dependency making it available for all the loaded plugins
+Dependency:
+> Replace `$VERSION` with the latest version (We recommend you to use the latest RELEASE but feel free to use any of those).
+```xml
+<!-- DiscordBotBase -->
+<dependency>
+    <groupId>xyz.theprogramsrc</groupId>
+    <artifactId>SuperCoreAPI</artifactId>
+    <version>$VERSION</version>
+    <scope>compile</scope>
+</dependency>
+```
 
-#### I found an issue
-If you find any bug/issue I recommend you to create a ticket in [my discord](https://go.theprogramsrc.xyz/discord) but you can always create a [new issue](https://github.com/TheProgramSrc/SuperCoreAPI/issues), but keep in mind that Discord I'll get to you faster than an issue
+Avoiding Bugs:
+> To avoid bugs with other plugins using SuperCoreAPI is recommended to use this maven shade plugin (using relocation settings):
+```xml
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-shade-plugin</artifactId>
+    <version>3.1.0</version>
+    <executions>
+        <execution>
+            <phase>package</phase>
+            <goals>
+                <goal>shade</goal>
+            </goals>
+            <configuration>
+                <createDependencyReducedPom>false</createDependencyReducedPom>
+                <relocations>
+                    <relocation>
+                        <pattern>xyz.theprogramsrc.supercoreapi</pattern>
+                        <shadedPattern>com.example.myplugin.supercoreapi</shadedPattern>
+                    </relocation>
+                </relocations>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
+```
+Make sure to replace `com.example.myplugin` with your own package.
 
-#### I love your work! Can I help?
-Yes! You can always contribute with code to the API or making a donation with the Sponsor button
+# Reporting Issues
+Feel free to open a ticket or ask to the community in our [discord server](https://go.theprogramsrc.xyz/discord), you may also create a [new issue](https://github.com/TheProgramSrc/SuperCoreAPI/issues).
+
+# Contributions
+We're happy to see that you wanna contribute to the repo! Feel free to fork it and open a new pull request anytime! If you want to you can also donate using the Sponsor button :)
