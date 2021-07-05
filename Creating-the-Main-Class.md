@@ -30,3 +30,5 @@ public class MySpigotPlugin extends SpigotPlugin{
 ```
 
 You need to extend your main class to the `SpigotPlugin` class because the API needs to pre-load a lot of stuff like the translation manager, configuration files, etc.
+
+> Make sure to specify your main class in the plugin.yml so it can be loaded into the server.
