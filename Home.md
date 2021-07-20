@@ -1,4 +1,8 @@
+# Welcome
 Welcome to the SuperCoreAPI wiki!
+
+# Plugins Using SuperCoreAPI:
+- [SuperAuth](/TheProgramSrc/SuperAuth)
 
 # Installation
 
@@ -13,12 +17,11 @@ Repository
 ```
 <br>
 
-![Latest Snapshot](https://img.shields.io/nexus/s/xyz.theprogramsrc/SuperCoreAPI?label=Latest%20SNAPSHOT&server=https%3A%2F%2Frepo.theprogramsrc.xyz)
-![Latest Release](https://img.shields.io/nexus/r/xyz.theprogramsrc/SuperCoreAPI?label=Latest%20RELEASE&nexusVersion=3&server=https%3A%2F%2Frepo.theprogramsrc.xyz)
+![Latest Version](https://img.shields.io/badge/dynamic/xml?label=Version&query=%2F%2Fversioning%2Flatest&url=https%3A%2F%2Frepo.theprogramsrc.xyz%2Frepository%2Fmaven-public%2Fxyz%2Ftheprogramsrc%2FSuperCoreAPI%2Fmaven-metadata.xml)
 
 
 Dependency:
-> Replace `$VERSION` with the latest version (We recommend you to use the latest RELEASE but feel free to use any of those).
+> Replace `$VERSION` with the latest version
 ```xml
 <!-- DiscordBotBase -->
 <dependency>
