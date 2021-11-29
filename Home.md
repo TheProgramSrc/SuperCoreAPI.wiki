@@ -17,16 +17,16 @@ Repository
 ```
 <br>
 
-![Latest Version](https://img.shields.io/badge/dynamic/xml?label=Version&query=%2F%2Fversioning%2Flatest&url=https%3A%2F%2Frepo.theprogramsrc.xyz%2Frepository%2Fmaven-public%2Fxyz%2Ftheprogramsrc%2FSuperCoreAPI%2Fmaven-metadata.xml)
+![Latest Version](https://img.shields.io/badge/dynamic/xml?label=Version&query=%2F%2Fversioning%2Flatest&url=https%3A%2F%2Frepo.theprogramsrc.xyz%2Frepository%2Fmaven-public%2Fxyz%2Ftheprogramsrc%2Fsupercoreapi%2Fmaven-metadata.xml)
 
 
 Dependency:
 > Replace `$VERSION` with the latest version
 ```xml
-<!-- DiscordBotBase -->
+<!-- SuperCoreAPI -->
 <dependency>
     <groupId>xyz.theprogramsrc</groupId>
-    <artifactId>SuperCoreAPI</artifactId>
+    <artifactId>supercoreapi</artifactId>
     <version>$VERSION</version>
     <scope>compile</scope>
 </dependency>
@@ -65,3 +65,7 @@ Feel free to open a ticket or ask to the community in our [discord server](https
 
 # Contributions
 We're happy to see that you wanna contribute to the repo! Feel free to fork it and open a new pull request anytime! If you want to you can also donate using the Sponsor button :)
+
+# Common Problems
+> Having issues similar to 'X resource is missing and couldn't download it' or 'The dependency required by supercoreapi is missing'?
+Try adding the exact same repositories that we use with SuperCoreAPI to your project. For some unknown reason this is happening and by adding the repos we use it'll fix the issue.
